@@ -69,8 +69,10 @@ The parameter is prefix with `$` and add index, and here provided two example:
         `https://github.com/VenseChang/sc-url`  
  
     3. If you input `@github VenseChang sc-url` in url of browser, it will redirect to  
-        `https://github.com/VenseChang/sc-url`
-
+        `https://github.com/VenseChang/sc-url`  
+ 
+    4. If you input `@github Doggy woof` in url of browser, it will redirect to  
+        `https://github.com/VenseChang`  
 > Memo: The shortcut and parameters split with space
 
 If you have any idea or advice for this extension, you can create issue or PR for me.  
