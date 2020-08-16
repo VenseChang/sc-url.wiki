@@ -62,9 +62,12 @@ The parameter is prefix with `$` and add index, and here provided two example:
         - shortcut： `github`
         - target： `https://github.com/$1/$2`
 - Used
-    1. If you input `@github` in url of browser, it will redirect to `https://github.com/VenseChang`
-    2. If you input `@github sc-url` in url of browser, it will redirect to `https://github.com/VenseChang/sc-url`
-    3. If you input `@github VenseChang sc-url` in url of browser, it will redirect to `https://github.com/VenseChang/sc-url`
+    1. If you input `@github` in url of browser, it will redirect to  
+        `https://github.com/VenseChang`
+    2. If you input `@github sc-url` in url of browser, it will redirect to  
+        `https://github.com/VenseChang/sc-url`
+    3. If you input `@github VenseChang sc-url` in url of browser, it will redirect to  
+        `https://github.com/VenseChang/sc-url`
 
 > Memo: The shortcut and parameters split with space
 
