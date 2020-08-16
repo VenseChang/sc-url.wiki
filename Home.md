@@ -1,6 +1,13 @@
 # Welcome to the sc-url wiki!
 This is a shortcut url extension which is for easier redirect to target page of Chrome. You can setup shortcut word for target url, and easy to use. 
 
+## Directory
+- [Usage](#usage)
+- [How to go to the setting page](#how-to-go-to-the-setting-page)
+- [How does the extension work](#how-to-go-to-the-setting-page)
+- [How to use this extension](#how-to-use-this-extension)
+- [How to set parameter for target url](#how-to-set-parameter-for-target-url)
+
 ## Usage
 ### How to go to the setting page
 You can go to the options page to add your setting, and there are two ways to the options page.
