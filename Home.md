@@ -50,7 +50,12 @@ In v2 waiting to be released, generics are supported. You can add several url fo
 When you use this extension and you give wrong amount of parameters, it will use the url which is without any parameters if you setted.
 
 ### How to set parameter for target url
-The parameter is prefix with `$` and add index, and here provided two example:
+The parameter is prefix with `$v` and add index, and here provided two example:
+> prefix changes
+> version <= 2.0: prefix is $
+> version > 2.0: prefix is $v
+
+
 - Settings
     1. no parameter
         - shortcut： `github`
